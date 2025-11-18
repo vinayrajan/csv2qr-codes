@@ -2,8 +2,12 @@
 Python code to convert a basic id,title,url csv to qrcodes.
 
 ```
-This python code reads the csv[urls.csv] for id, title, url and converts the url to qr code. Every qrcode is 400x400px png image. 
-The qr codes are saved in the qr_codes folder. The output is saved in a temp html file, the htmloutput is a gallery.
+This python code reads the csv[urls.csv] for id, title, url and converts the url to qr code. 
+Every qrcode is 400x400px png image. The qr codes are saved in the qr_codes folder. 
+The output is saved in a temp html file, the htmloutput is a gallery.
+
+Sample CSV source
+https://www.datablist.com/learn/csv/download-sample-csv-files#customers-dataset
 ```
 
 ## Requirements
