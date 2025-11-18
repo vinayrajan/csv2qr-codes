@@ -47,7 +47,7 @@ def generate_qr_codes_from_csv(csv_file_path,html_file_path, output_directory="q
 
             # Define the output filename for the QR code
             # Using a unique identifier like an index or a specific column value
-            filename = f"{row.get('Name', f'qr_code_{i+1}')}.png" # Use 'Name' if available, otherwise use index
+            filename = f"{row.get('id', f'qr_code_{i+1}')}.png" # Use 'Name' if available, otherwise use index
             output_path = os.path.join(output_directory, filename)
 
             # Save the QR code image
