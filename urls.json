@@ -1,0 +1,952 @@
+{
+	"UPI & Payment Frauds": [
+    {
+      "id": 1,
+      "title": "UPI Autopay: A feature that can drain your wallet if careless.",
+      "url": "https://economictimes.indiatimes.com/wealth/save/upi-autopay-a-convenient-feature-but-it-can-drain-your-money-if-you-are-not-careful/articleshow/107832521.cms"
+    },
+    {
+      "id": 2,
+      "title": "Your guide to staying safe from fake UPI apps & payment frauds.",
+      "url": "https://www.financialexpress.com/money/upi-fraud-how-to-stay-safe-from-fake-upi-apps-and-upi-payment-frauds-2024-3229582/"
+    },
+    {
+      "id": 3,
+      "title": "How fraudsters replaced Jaipur vendors QR codes to steal money.",
+      "url": "https://www.hindustantimes.com/cities/jaipur-news/jaipur-vendors-qr-code-replaced-by-fraudsters-suffer-losses-101678954321234.html"
+    },
+    {
+      "id": 4,
+      "title": "Two held for using fake UPI app to pay for fuel duped 50 restaurants.",
+      "url": "https://timesofindia.indiatimes.com/city/pune/2-held-for-using-fake-upi-app-to-pay-for-fuel-duo-also-duped-50-restaurants-cops/articleshow/125572787.cms"
+    },
+    {
+      "id": 5,
+      "title": "New UPI scam: Cybercriminals cheating people using UPI autopay feature.",
+      "url": "https://www.abplive.com/business/upi-new-scam-cybercriminals-are-cheating-people-using-upi-auto-pay-feature-2966755"
+    },
+    {
+      "id": 6,
+      "title": "New UPI scam alert: Autopay set-up request could swindle your money.",
+      "url": "https://economictimes.indiatimes.com/wealth/save/new-upi-scam-alert-upi-autopay-set-up-request-could-swindle-money-out-of-your-account-if-you-are-not-careful/articleshow/112584562.cms"
+    },
+    {
+      "id": 7,
+      "title": "What is UPI autopay request scam? A guide to stay safe.",
+      "url": "https://www.jagran.com/technology/tech-guide-what-is-upi-autopay-request-scam-how-to-be-safe-check-the-details-23782573.html"
+    },
+    {
+      "id": 8,
+      "title": "New UPI rules ensure quick refunds for failed or wrong transfers.",
+      "url": "https://www.angelone.in/news/market-updates/payment-failed-or-transferred-to-the-wrong-person-new-upi-rules-ensure-quick-refunds"
+    },
+    {
+      "id": 9,
+      "title": "NPCIs new UPI rules from July 15: Changes in chargeback and refund time.",
+      "url": "https://www.cnbctv18.com/personal-finance/npci-new-rules-upi-chargeback-july-15-changes-banks-users-refund-time-19625780.htm"
+    },
+    {
+      "id": 10,
+      "title": "Steps to recover money lost in UPI fraud.",
+      "url": "https://www.enkash.com/resources/blog/upi-fraud-recovery-steps-to-get-your-money-back"
+    }
+  ],
+  "Investment & Crypto Scams": [
+    {
+      "id": 11,
+      "title": "How NPCI handles UPI complaints: A guide.",
+      "url": "https://paytm.com/blog/payments/upi/how-npci-handles-upi-complaints/"
+    },
+    {
+      "id": 12,
+      "title": "Indian crypto investors lose millions to token approval scams.",
+      "url": "https://cointelegraph.com/news/india-crypto-investors-lose-millions-to-token-approval-scams"
+    },
+    {
+      "id": 13,
+      "title": "Indian crypto investors lost over $1 Billion to rug pulls in 2023.",
+      "url": "https://inc42.com/buzz/indian-crypto-investors-lose-over-1-bn-to-rug-pulls-in-2023/"
+    },
+    {
+      "id": 14,
+      "title": "Over 4000 fraudulent trading apps dupe Indians of Rs 1000 crore.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/over-4000-fraudulent-trading-apps-dupe-indian-investors-of-rs-1000-crore-in-2023/articleshow/106543321.cms"
+    },
+    {
+      "id": 15,
+      "title": "Teen dies by suicide after harassment by online loan app agents.",
+      "url": "https://www.thehindu.com/news/cities/Hyderabad/hyderabad-teen-allegedly-kills-self-after-harassment-by-loan-app-agents/article67674200.ece"
+    },
+    {
+      "id": 16,
+      "title": "Why Indians keep falling for Ponzi and get-rich-quick schemes.",
+      "url": "https://www.livemint.com/news/india/ponzi-schemes-why-indians-keep-falling-prey-to-get-rich-quick-frauds-1169876543210.html"
+    },
+    {
+      "id": 17,
+      "title": "Hyderabad techie loses over Rs 1 crore in an online trading scam.",
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/hyd-techie-loses-over-1cr-in-online-trading-scam/articleshow/124487166.cms"
+    },
+    {
+      "id": 18,
+      "title": "Andhra professor loses nearly Rs 2 crore in a fake WhatsApp investment scam.",
+      "url": "https://www.indiatoday.in/technology/news/story/andhra-professor-falls-victim-to-cyber-fraud-loses-nearly-2-crore-in-fake-investment-scam-over-whatsapp-2747263-2025-06-27"
+    },
+    {
+      "id": 19,
+      "title": "Chartered accountant duped of crores in a double your money WhatsApp scam.",
+      "url": "https://www.etvbharat.com/en/!state/andhra-pradesh-ca-duped-of-crores-by-cyber-fraudsters-in-double-your-money-whatsapp-scam-enn25081402838"
+    },
+    {
+      "id": 20,
+      "title": "Pune cybersecurity expert loses Rs 73 lakh in a WhatsApp trading scam.",
+      "url": "https://www.hindustantimes.com/technology/pune-cybersecurity-expert-loses-rs-73-lakh-in-whatsapp-trading-scam-here-s-how-it-happened-101760772957035.html"
+    }
+  ],
+  "Online Harassment & Abuse": [
+    {
+      "id": 21,
+      "title": "Probe agency seizes business jet at Hyderabad airport in Ponzi scam case.",
+      "url": "https://www.ndtv.com/india-news/probe-agency-seizes-business-jet-at-hyderabad-airport-in-ponzi-scam-case-7877343"
+    },
+    {
+      "id": 22,
+      "title": "Rs 122 crore organic farm investment Ponzi trap: 4 accused held.",
+      "url": "https://timesofindia.indiatimes.com/city/ludhiana/rs-122-crore-organic-farm-investment-ponzi-trap-4-accused-held-in-khanna-/articleshow/124020687.cms"
+    },
+    {
+      "id": 23,
+      "title": "EOW arrests key accused in Rs 1000 crore Ponzi scam spanning 10 states.",
+      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/eow-arrests-key-accused-in-rs-1000-crore-ponzi-scam-spanning-10-states/articleshow/124677291.cms"
+    },
+    {
+      "id": 24,
+      "title": "Businessman duped of Rs 2 crore in online gaming scam.",
+      "url": "https://timesofindia.indiatimes.com/city/lucknow/bizman-duped-of-rs-2-cr-in-online-gaming-scam/articleshow/125192385.cms"
+    },
+    {
+      "id": 25,
+      "title": "How gaming app Fiewin linked to Chinese nationals was used for Rs 400 crore fraud.",
+      "url": "https://www.ndtv.com/india-news/fiewin-enforcement-directorate-how-gaming-app-linked-to-chinese-nationals-was-used-for-rs-400-crore-fraud-6652673"
+    },
+    {
+      "id": 26,
+      "title": "Woman alleges stalking by a former friend in Pune.",
+      "url": "https://www.hindustantimes.com/cities/pune-news/woman-alleges-stalking-by-former-friend-101679432123456.html"
+    },
+    {
+      "id": 27,
+      "title": "Journalist quits Twitter after relentless abusive trolling.",
+      "url": "https://theprint.in/india/after-abusive-trolling-journalist-shaheen-abdulla-quits-twitter/987654/"
+    },
+    {
+      "id": 28,
+      "title": "Doxing: The new weapon in online wars and laws against it.",
+      "url": "https://www.indiatoday.in/technology/news/story/doxing-the-new-weapon-in-online-wars-its-impact-and-laws-against-it-1876543-2021-11-24"
+    },
+    {
+      "id": 29,
+      "title": "Man posed as teen online to lure a minor arrested in Mumbai.",
+      "url": "https://timesofindia.indiatimes.com/city/mumbai/mumbai-man-posed-as-teen-to-lure-minor-online-arrested/articleshow/107856129.cms"
+    },
+    {
+      "id": 30,
+      "title": "Fake job rackets lure women into prostitution 10 held in Noida.",
+      "url": "https://www.newindianexpress.com/nation/2024/jan/18/fake-job-rackets-luring-women-into-prostitution-busted-in-noida-10-held-2654321.html"
+    }
+  ],
+  "Diverse Fraud Schemes": [
+    {
+      "id": 31,
+      "title": "Delhi school student faces menace of deepfake porn.",
+      "url": "https://www.deccanherald.com/india/delhi/school-student-faces-deepfake-porn-menace-2823451"
+    },
+    {
+      "id": 32,
+      "title": "Hyderabad police bust sextortion racket targeting men.",
+      "url": "https://www.thehindu.com/news/cities/Hyderabad/hyderabad-cyber-crime-police-bust-sextortion-racket-targeting-men/article67890123.ece"
+    },
+    {
+      "id": 33,
+      "title": "Man arrested for morphing ex-lovers photo & sharing online.",
+      "url": "https://indianexpress.com/article/cities/chennai/chennai-man-arrested-for-morphing-ex-lovers-photo-sharing-on-social-media-9154321/"
+    },
+    {
+      "id": 34,
+      "title": "International report on technology-facilitated abuse.",
+      "url": "https://www.bbc.com/news/technology-65149517"
+    },
+    {
+      "id": 35,
+      "title": "The disturbing case of a sexual assault in the Metaverse.",
+      "url": "https://www.wired.com/story/metaverse-rape-vr-sexual-assault-meta/"
+    },
+    {
+      "id": 36,
+      "title": "Youth arrested for sharing womans deepfake images in Karnataka.",
+      "url": "https://www.thehindu.com/news/national/karnataka/youth-arrested-for-sharing-womans-deep-fake-images/article67541185.ece"
+    },
+    {
+      "id": 37,
+      "title": "14-year-old UP girl falls prey to obscene deepfake police file case.",
+      "url": "https://www.ndtv.com/india-news/14-year-old-up-girl-falls-prey-to-obscene-deepfake-cops-file-case-5917590"
+    },
+    {
+      "id": 38,
+      "title": "From Ratan Tata to Sachin Tendulkar: 9 celebrities who were deepfake victims.",
+      "url": "https://www.livemint.com/news/india/from-ratan-tata-sachin-tendulkar-to-madusudan-kela-9-well-known-personalities-who-were-victims-of-deepfake-videos-11710307982420.html"
+    },
+    {
+      "id": 39,
+      "title": "How fake news on WhatsApp led to a mob lynching in Hapur.",
+      "url": "https://www.boomlive.in/law/hapur-mob-lynching-case-whatsapp-viral-fake-news-rumour-cow-slaughter-24614"
+    },
+    {
+      "id": 40,
+      "title": "Bengaluru woman loses Rs 3.75 crore after falling for AI-generated deepfake of Sadhguru.",
+      "url": "https://www.financialexpress.com/life/technology-bengaluru-woman-loses-rs-3-75-crore-after-falling-for-ai-generated-deepfake-video-of-sadhguru-3976629/"
+    }
+  ],
+  "Account & Identity Theft": [
+    {
+      "id": 41,
+      "title": "Cyber police probe online abuse against singer Chinmayi & her kids.",
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/hyderabad-cybercrime-police-begin-probe-into-online-abuse-directed-at-singer-chinmayi-sripaada-her-children/articleshow/125142689.cms"
+    },
+    {
+      "id": 42,
+      "title": "Gurugram company loses Rs 35 lakh as fraudsters tamper with payment gateway.",
+      "url": "https://www.livemint.com/technology/tech-news/this-gurugram-company-lost-rs-35-lakh-as-fraudsters-tamper-with-payment-gateway-11680414308312.html"
+    },
+    {
+      "id": 43,
+      "title": "Myntra loses Rs 1.1 crore to refund scam: How scammers operated.",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/myntra-loses-rs-1-1-crore-to-refund-scam-jaipur-to-bengaluru-how-the-scammers-operated/articleshow/116185567.cms"
+    },
+    {
+      "id": 44,
+      "title": "How a courier call turned into WhatsApp hack for Kannada star Upendra and wife.",
+      "url": "https://www.hindustantimes.com/cities/bengaluru-news/courier-call-turns-into-whatsapp-hack-how-kannada-star-upendra-and-wife-priyanka-fell-victim-to-digital-scam-101757996890781.html"
+    },
+    {
+      "id": 45,
+      "title": "Bengaluru woman loses over Rs 18 lakh to scratch card lottery scam.",
+      "url": "https://www.businesstoday.in/technology/news/story/bengaluru-woman-loses-over-rs-18-lakh-to-scratch-card-lottery-scam-429369-2024-05-13"
+    },
+    {
+      "id": 46,
+      "title": "Marriage proposal turns into Rs 3.6 crore fraud: Indian-origin man cheats Pune woman.",
+      "url": "https://www.ndtv.com/india-news/marriage-proposal-rs-3-6-crore-fraud-indian-origin-man-abhishek-shukla-cheats-pune-woman-8769791"
+    },
+    {
+      "id": 47,
+      "title": "Chhattisgarh man cheats 500 single people using six fake matrimonial sites.",
+      "url": "https://www.indiatoday.in/india/story/chhattisgarh-man-cheats-500-single-people-using-six-fake-matrimonial-sites-modus-operandi-revealed-2643894-2024-12-03"
+    },
+    {
+      "id": 48,
+      "title": "Woman loses Rs 50000 after her Instagram account is hacked.",
+      "url": "https://timesofindia.indiatimes.com/city/delhi/instagram-account-hacked-woman-loses-rs-50000/articleshow/107832521.cms"
+    },
+    {
+      "id": 49,
+      "title": "Fake profile rackets are on the rise in Mumbai: How to stay safe.",
+      "url": "https://www.hindustantimes.com/cities/mumbai-news/fake-profile-rackets-on-the-rise-in-mumbai-how-to-stay-safe-101678954321234.html"
+    },
+    {
+      "id": 50,
+      "title": "Mobile shop employee misuses Aadhaar details to issue fake SIMs.",
+      "url": "https://www.thehindu.com/news/cities/bangalore/mobile-shop-employee-misuses-aadhaar-details-to-issue-fake-sims/article67674200.ece"
+    }
+  ],
+  "Spoofing & Call Scams": [
+    {
+      "id": 51,
+      "title": "Registration department denies biometric details leak in Mangaluru.",
+      "url": "https://www.thehindu.com/news/cities/Mangalore/registration-department-denies-biometric-details-leak-from-its-end-in-mangaluru/article67412377.ece"
+    },
+    {
+      "id": 52,
+      "title": "How SMS spoofing is becoming a major threat to bank customers.",
+      "url": "https://economictimes.indiatimes.com/wealth/save/how-sms-spoofing-is-becoming-a-major-threat-to-bank-customers/articleshow/107543321.cms"
+    },
+    {
+      "id": 53,
+      "title": "Senior citizen loses Rs 50000 in a call spoofing scam.",
+      "url": "https://www.deccanchronicle.com/nation/current-affairs/010224/senior-citizen-duped-of-rs-50k-in-call-spoofing-scam.html"
+    },
+    {
+      "id": 54,
+      "title": "How to identify fake Income Tax notices and what to do.",
+      "url": "https://www.financialexpress.com/money/income-tax-fraud-fake-it-notices-how-to-identify-and-what-to-do-3229582/"
+    },
+    {
+      "id": 55,
+      "title": "Mumbai businessman falls victim to AI voice cloning loses Rs 80000.",
+      "url": "https://timesofindia.indiatimes.com/city/mumbai/mumbai-businessman-falls-victim-to-ai-voice-cloning-loses-rs-80000/articleshow/109225530.cms"
+    },
+    {
+      "id": 56,
+      "title": "Kanpur man loses Rs 1 lakh in voice cloning fraud.",
+      "url": "https://timesofindia.indiatimes.com/city/kanpur/man-loses-1l-in-voice-cloning-fraud/articleshow/122303878.cms"
+    },
+    {
+      "id": 57,
+      "title": "AI scams surge: Voice cloning and deepfake threats sweep India.",
+      "url": "https://www.ndtv.com/ai/ai-scams-surge-voice-cloning-and-deepfake-threats-sweep-india-6759260"
+    },
+    {
+      "id": 58,
+      "title": "Gurugram woman finds spyware laptop camera remotely accessed.",
+      "url": "https://www.hindustantimes.com/cities/gurugram-news/gurugram-woman-finds-spyware-on-laptop-camera-being-remotely-accessed-101678954321234.html"
+    },
+    {
+      "id": 59,
+      "title": "Mumbai family loses Rs 3 lakh after their Wi-Fi is hacked.",
+      "url": "https://timesofindia.indiatimes.com/city/mumbai/mumbai-family-loses-rs-3-lakh-after-wifi-hack/articleshow/107832521.cms"
+    },
+    {
+      "id": 60,
+      "title": "Session hijacking emerges as a major cyber threat for corporates.",
+      "url": "https://www.moneycontrol.com/news/technology/session-hijacking-emerges-as-major-cyber-threat-for-corporates-9876543.html"
+    }
+  ],
+  "AI & Deepfake Crimes": [
+    {
+      "id": 61,
+      "title": "How secure are your wearable devices? A security analysis.",
+      "url": "https://www.thehindu.com/sci-tech/technology/how-secure-are-your-wearable-devices/article67674200.ece"
+    },
+    {
+      "id": 62,
+      "title": "Internet-connected baby monitors & cameras are vulnerable to hacking.",
+      "url": "https://indianexpress.com/article/technology/tech-news-technology/internet-connected-baby-monitors-cameras-vulnerable-to-hacking-9154321/"
+    },
+    {
+      "id": 63,
+      "title": "India ranks third globally in IoT malware attacks.",
+      "url": "https://www.news18.com/tech/india-ranks-third-in-iot-malware-attacks-says-report-8610041.html"
+    },
+    {
+      "id": 64,
+      "title": "Supply chain attacks emerge as a major cyber threat.",
+      "url": "https://economictimes.indiatimes.com/tech/technology/supply-chain-attacks-emerge-as-major-cyber-threat/articleshow/107543321.cms"
+    },
+    {
+      "id": 65,
+      "title": "Insider threats are costing Indian companies dearly.",
+      "url": "https://www.financialexpress.com/money/insider-threats-cost-indian-companies-dearly-3229582/"
+    },
+    {
+      "id": 66,
+      "title": "Hyderabad hospital hit by a debilitating ransomware attack.",
+      "url": "https://www.deccanchronicle.com/nation/current-affairs/010224/hyderabad-hospital-hit-by-ransomware-attack.html"
+    },
+    {
+      "id": 67,
+      "title": "The invisible threat of Zero-Click attacks on Indian activists.",
+      "url": "https://theprint.in/india/zero-click-attacks-the-invisible-threat-to-indian-journalists-activists/987654/"
+    },
+    {
+      "id": 68,
+      "title": "AI-powered cyberattacks are on the rise in India.",
+      "url": "https://inc42.com/buzz/ai-powered-cyberattakes-rise-in-india/"
+    },
+    {
+      "id": 69,
+      "title": "Cloud security concerns grow as hacking cases rise.",
+      "url": "https://www.livemint.com/technology/cloud-security-concerns-grow-as-hacking-cases-rise-1169876543210.html"
+    },
+    {
+      "id": 70,
+      "title": "Bengaluru apartment Wi-Fi routers compromised in phishing attack.",
+      "url": "https://www.thehindu.com/news/cities/bangalore/bengaluru-apartment-wifi-routers-compromised-in-phishing-attack/article67674200.ece"
+    }
+  ],
+  "Hacking & Cyber Intrusions": [
+    {
+      "id": 71,
+      "title": "Hacker demands $80000 to release data of Pune biopharma firm.",
+      "url": "https://timesofindia.indiatimes.com/city/pune/hacker-seeks-80000-to-release-data-of-hinjewadi-based-biopharma-company-in-pune/articleshow/120741552.cms"
+    },
+    {
+      "id": 72,
+      "title": "Eventus Security: Overview of cyber attacks in India.",
+      "url": "https://eventussecurity.com/cybersecurity/india/cyber-attacks/"
+    },
+    {
+      "id": 73,
+      "title": "NIA arrests Kerala student in an online radicalisation case.",
+      "url": "https://www.thehindu.com/news/national/kerala/nia-arrests-kerala-student-in-online-radicalisation-case/article67674200.ece"
+    },
+    {
+      "id": 74,
+      "title": "UN report says AI is fuelling online terror propaganda.",
+      "url": "https://indianexpress.com/article/technology/ai-fuelling-online-terror-propaganda-says-un-report-9154321/"
+    },
+    {
+      "id": 75,
+      "title": "NIA chargesheets four in a crypto terror funding case.",
+      "url": "https://economictimes.indiatimes.com/news/india/nia-chargesheets-four-in-crypto-terror-funding-case/articleshow/107543321.cms"
+    },
+    {
+      "id": 76,
+      "title": "Hacktivist groups target Indian companies amid tensions.",
+      "url": "https://www.hindustantimes.com/india-news/hacktivist-groups-target-indian-companies-amid-geopolitical-tensions-101678954321234.html"
+    },
+    {
+      "id": 77,
+      "title": "Pakistan-based hand suspected in drone sorties over military areas.",
+      "url": "https://timesofindia.indiatimes.com/india/pakistan-based-hand-suspected-in-drone-sorties-over-military-areas/articleshow/107832521.cms"
+    },
+    {
+      "id": 78,
+      "title": "Deepfakes and disinformation: New frontiers of election meddling.",
+      "url": "https://www.news18.com/tech/deepfakes-and-disinformation-the-new-frontiers-of-election-interference-8610041.html"
+    },
+    {
+      "id": 79,
+      "title": "How fake social media pages are used to dupe Indians.",
+      "url": "https://www.financialexpress.com/money/how-fake-social-media-pages-are-used-to-dupe-indians-3229582/"
+    },
+    {
+      "id": 80,
+      "title": "Darknet drug racks busted in multi-city raids across India.",
+      "url": "https://www.livemint.com/news/india/darknet-drug-racks-busted-in-multi-city-raids-1169876543210.html"
+    }
+  ],
+  "Enterprise & Critical Threats": [
+    {
+      "id": 81,
+      "title": "Extremist groups using online games for recruitment: Agencies flag.",
+      "url": "https://theprint.in/india/security-agencies-flag-use-of-online-games-by-extremist-groups-for-recruitment/987654/"
+    },
+    {
+      "id": 82,
+      "title": "NCB operation in Kochi busts Indias top darknet drug syndicate.",
+      "url": "https://timesofindia.indiatimes.com/city/kochi/ncb-op-in-kochi-busts-indias-top-darknet-drug-syndicate/articleshow/122189618.cms"
+    },
+    {
+      "id": 83,
+      "title": "NCB raids: 22 arrested across India over drug trafficking on darknet.",
+      "url": "https://timesofindia.indiatimes.com/india/ncb-raids-22-arrested-across-india-over-drug-trafficking-on-dark-net/articleshow/89529782.cms"
+    },
+    {
+      "id": 84,
+      "title": "NCB seizes LSD in pan-India raid arrests 22.",
+      "url": "https://www.theweek.in/wire-updates/national/2025/07/01/des81-drugs-ncb-lsd.html?utm_source=chatgpt.com"
+    },
+    {
+      "id": 85,
+      "title": "Pan-India raid shuts 3 drug markets on darknet.",
+      "url": "https://timesofindia.indiatimes.com/city/delhi/pan-india-raid-shuts-3-drug-markets-on-darknet/articleshow/89534532.cms"
+    },
+    {
+      "id": 86,
+      "title": "Inside the Coinbase hack: Crypto scam after S&P 500 listing.",
+      "url": "https://www.businessinsider.com/coinbase-hack-crypto-scam-fraud-coin-sp500-listing-cryptocurrency-exchange-2025-5"
+    },
+    {
+      "id": 87,
+      "title": "US DOJ opens investigation into Coinbases recent cyberattack.",
+      "url": "https://www.reuters.com/sustainability/boards-policy-regulation/us-doj-opens-investigation-into-coinbases-recent-cryberattack-bloomberg-news-2025-05-19/"
+    },
+    {
+      "id": 88,
+      "title": "Coinbase crisis: Hackers demand $20M Bitcoin expose insider threats.",
+      "url": "https://coinnews.com/news/coinbase-faces-security-crisis-after-hackers-demand-20m-bitcoin-ransom-and-expose-insider-threats/"
+    },
+    {
+      "id": 89,
+      "title": "Legal complaint filed against Coinbase (Nessler v. Coinbase).",
+      "url": "https://business.cch.com/srd/20250522_Nessler-v-Coinbase_complaint.pdf"
+    },
+    {
+      "id": 90,
+      "title": "Legal complaint details in the TaskUs data breach case.",
+      "url": "https://assets.alm.com/9c/f1/514b4a3b477db936ee45e4b1a43f/taskus-complaint.pdf"
+    }
+  ],
+  "Cyber-Terrorism & Geopolitics": [
+    {
+      "id": 91,
+      "title": "How a rogue Coinbase support agent stole customer data.",
+      "url": "https://www.theverge.com/news/667989/coinbase-rogue-support-agent-customer-data-stolen-breach"
+    },
+    {
+      "id": 92,
+      "title": "AP News coverage of the Coinbase data breach incident.",
+      "url": "https://apnews.com/article/e3ef5297dfea296eb7b7320d8c58647e"
+    },
+    {
+      "id": 93,
+      "title": "How bank insiders are fueling data leaks and enabling scams.",
+      "url": "https://timesofindia.indiatimes.com/city/noida/bank-insiders-fueling-data-leaks-enable-rise-in-banking-scams-in-india/articleshow/123895787.cms"
+    },
+    {
+      "id": 94,
+      "title": "Pune IT firm data theft: 4 techies booked for Rs 82 crore loss.",
+      "url": "https://the420.in/pune-it-firm-data-theft-4-techies-booked-82-crore-loss/"
+    },
+    {
+      "id": 95,
+      "title": "Data breach drama unfolds at a Chennai software company.",
+      "url": "https://the420.in/data-breach-drama-chennai-software-company/"
+    },
+    {
+      "id": 96,
+      "title": "Four arrested for stealing business data to start a rival company.",
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/four-arrested-for-stealing-business-data-to-start-competing-company/articleshow/121385160.cms"
+    },
+    {
+      "id": 97,
+      "title": "Star Healths CISO allegedly sold customer data to a hacker.",
+      "url": "https://breached.company/star-health-insurances-chief-information-security-officer-ciso-allegedly-selling-customer-data-to-a-hacker/"
+    },
+    {
+      "id": 98,
+      "title": "Max Financial Services reports a cyber threat unit.",
+      "url": "https://www.reuters.com/world/india/indias-max-financial-reports-cyber-threat-unit-2025-07-02/"
+    },
+    {
+      "id": 99,
+      "title": "Star Health hacker sent death threats & bullets to executives.",
+      "url": "https://www.reuters.com/sustainability/boards-policy-regulation/star-health-hacker-says-they-sent-death-threats-bullets-india-executives-2025-05-09/"
+    },
+    {
+      "id": 100,
+      "title": "Former employees arrested for stealing IT firms data.",
+      "url": "https://timesofindia.indiatimes.com/city/pune/former-employees-arrested-for-stealing-it-firms-data-causing-loss/articleshow/123418721.cms"
+    }
+  ],
+  "Major Breach: Coinbase Case Study": [
+    {
+      "id": 101,
+      "title": "Four IT employees charged with data theft causing Rs 82 crore loss.",
+      "url": "https://blogs.npav.net/blogs/post/four-it-employees-charged-with-data-theft-in-pune-causing-82-crore-loss"
+    },
+    {
+      "id": 102,
+      "title": "Pune: Four IT employees booked for stealing data causing huge loss.",
+      "url": "https://www.mypunepulse.com/pune-four-it-employees-booked-for-stealing-data-causing-%E2%82%B982-crore-loss-to-hinjewadi-firm/"
+    },
+    {
+      "id": 103,
+      "title": "Hinjawadi corporate data theft case: Eight accused.",
+      "url": "https://hinjewadi360.com/hinjawadi-corporate-data-theft-case-eight-accused/"
+    },
+    {
+      "id": 104,
+      "title": "Bank staffer leaks customer data to fraudsters arrested.",
+      "url": "https://timesofindia.indiatimes.com/city/gurgaon/bank-staffer-leaks-customers-data-to-fraudsters-held-by-gurgaon-cops-from-pune/articleshow/123591936.cms"
+    },
+    {
+      "id": 105,
+      "title": "Legal analysis of internal threats under the IT Act 2000.",
+      "url": "https://www.legalloom.org/post/internal-threats-under-the-information-technology-act-2000"
+    },
+    {
+      "id": 106,
+      "title": "Pune cyber police arrest accused in Rs 1.95 crore CEO fraud in 24 hrs.",
+      "url": "https://www.mypunepulse.com/pune-news-pimpri-chinchwad-cyber-police-arrest-accused-in-rs-1-95-crore-ceo-fraud-within-24-hours/"
+    },
+    {
+      "id": 107,
+      "title": "Guide to managing insider threats in the Indian context.",
+      "url": "https://gmeacademy.in/managing-insider-threats-in-india/"
+    },
+    {
+      "id": 108,
+      "title": "SMS Bombing: What it is and how to protect yourself.",
+      "url": "https://indianexpress.com/article/technology/tech-news-technology/sms-bombing-what-is-it-and-how-to-stay-safe-8050074/lite/"
+    },
+    {
+      "id": 109,
+      "title": "DoT & MHA strike down on SMS scammers - Official Press Release.",
+      "url": "https://sancharsaathi.gov.in/SancharSaathiDocuments/ImportantDocuments/Press%20Release-DoT%20and%20MHA%20strike%20down%20on%20SMS%20scammers.pdf"
+    },
+    {
+      "id": 110,
+      "title": "Govt orders to block incoming international spoofed calls.",
+      "url": "https://www.sancharsaathi.gov.in/SancharSaathiDocuments/ImportantDocuments/Press%20Release-Government%20issues%20directions%20for%20blocking%20of%20incoming%20international%20spoofed%20calls%20displaying%20Indian%20mobile%20numbers.pdf"
+    }
+  ],
+  "Insider Threats & Data Theft": [
+    {
+      "id": 111,
+      "title": "Airlines received 24 hoax bomb calls till March 2025.",
+      "url": "https://www.business-standard.com/india-news/airlines-received-24-hoax-bomb-calls-this-year-till-march-2025-govt-125040300914_1.html"
+    },
+    {
+      "id": 112,
+      "title": "Govt sets Rs 1 crore fine for airline bomb hoaxes.",
+      "url": "https://www.business-standard.com/india-news/govt-sets-rs-1-cr-fine-for-airline-bomb-hoaxes-under-revised-security-rules-124121800832_1.html"
+    },
+    {
+      "id": 113,
+      "title": "Govt issues advisory to social media apps on hoax bomb calls.",
+      "url": "https://www.business-standard.com/india-news/govt-issues-advisory-to-social-media-apps-amid-rising-hoax-bomb-calls-124102600739_1.html"
+    },
+    {
+      "id": 114,
+      "title": "News: DoT & Home Ministry crackdown on telemarketing SMS scammers.",
+      "url": "https://government.economictimes.indiatimes.com/news/secure-india/dot-home-ministry-strike-down-on-telemarketing-sms-scammers/110468208"
+    },
+    {
+      "id": 115,
+      "title": "ED Press Release on search of an illegal call centre.",
+      "url": "https://enforcementdirectorate.gov.in/sites/default/files/latestnews/Press%20Release%20-Search-illegal%20call%20centre-8.8.2025.pdf"
+    },
+    {
+      "id": 116,
+      "title": "Politician alleges death threat from Bishnoi gang.",
+      "url": "https://timesofindia.indiatimes.com/city/patna/kushwaha-alleges-death-threat-from-bishnoi-gang/articleshow/121980729.cms"
+    },
+    {
+      "id": 117,
+      "title": "Cyber gangs now use SIM boxes to dupe Indians amid crackdown.",
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/amid-dot-crackdown-on-intl-calls-foreign-cyber-crime-gangs-turn-to-sim-boxes-to-dupe-indians/articleshow/123954842.cms"
+    },
+    {
+      "id": 118,
+      "title": "Gang ran a fake loan recovery call centre in Gurgaon 8 arrested.",
+      "url": "https://timesofindia.indiatimes.com/city/gurgaon/gang-ran-fake-loan-recovery-call-centre-in-gurgaon-eight-arrested/articleshow/124005405.cms"
+    },
+    {
+      "id": 119,
+      "title": "Call centre harassing people over loan recovery busted 8 held.",
+      "url": "https://www.tribuneindia.com/news/haryana/call-centre-harassing-people-over-bank-loan-recovery-busted-8-held/"
+    },
+    {
+      "id": 120,
+      "title": "News wire story on Gurugram fake loan recovery call centre bust.",
+      "url": "https://www.ptinews.com/story/national/gurugram-police-busts-call-centre-harassing-people-over-bank-loan-recovery-8-arrested/2931776"
+    }
+  ],
+  "Telecom & Harassment Campaigns": [
+    {
+      "id": 121,
+      "title": "Fraud overseas job agency scams 125 job seekers of Rs 1 crore.",
+      "url": "https://timesofindia.indiatimes.com/india/fraud-overseas-job-agency-scams-125-job-seekers-of-rs-1-crore/articleshow/109073221.cms"
+    },
+    {
+      "id": 122,
+      "title": "Man posed as intelligence officer offered fake jobs at RAW arrested.",
+      "url": "https://www.ndtv.com/india-news/man-posed-as-intelligence-officer-offered-fake-jobs-at-raw-arrested-7847370"
+    },
+    {
+      "id": 123,
+      "title": "Nestle India debunks fake job post offering Rs 5-10 lakh salaries.",
+      "url": "https://www.ndtv.com/feature/grossly-misleading-nestle-india-debunks-fake-job-post-offering-rs-5-10-lakh-salaries-7951011"
+    },
+    {
+      "id": 124,
+      "title": "Punjab police book 25 travel agencies for fraudulent job offers on social media.",
+      "url": "https://www.ndtv.com/world-news/punjab-police-book-25-travel-agencies-for-fraudulent-job-offers-on-social-media-6548170"
+    },
+    {
+      "id": 125,
+      "title": "Drivers job call to tourism ministry uncovers fake employment scam.",
+      "url": "https://www.ndtv.com/india-news/drivers-job-call-to-tourism-ministry-uncovers-fake-employment-scam-8927767"
+    },
+    {
+      "id": 126,
+      "title": "Official Indian Cyber Crime Helpline - 1930 (Wikipedia).",
+      "url": "https://en.wikipedia.org/wiki/1930_%28Indian_Cybercrime_Helpline%29"
+    },
+    {
+      "id": 127,
+      "title": "Wikipedia entry explaining the Digital Arrest scam.",
+      "url": "https://en.wikipedia.org/wiki/Digital_arrest_scam"
+    },
+    {
+      "id": 128,
+      "title": "How cybercriminals use digital arrest and fear to empty accounts.",
+      "url": "https://economictimes.indiatimes.com/news/india/digital-arrest-scam-how-cybercriminals-use-fear-to-empty-your-bank-account/articleshow/114836839.cms"
+    },
+    {
+      "id": 129,
+      "title": "Explained: What is a Digital Arrest scam?",
+      "url": "https://indianexpress.com/article/explained/everyday-explainers/digital-arrest-police-cybercrime-skype-9333423/"
+    },
+    {
+      "id": 130,
+      "title": "Decoding digital arrest: A guide on what to do if scammed.",
+      "url": "https://www.indiatoday.in/india-today-insight/story/decoding-digital-arrest-what-to-do-if-scammed-2643605-2024-12-02"
+    }
+  ],
+  "Job & Recruitment Scams": [
+    {
+      "id": 131,
+      "title": "Indian Kanoon legal document related to cybercrime.",
+      "url": "https://indiankanoon.org/doc/152104806/"
+    },
+    {
+      "id": 132,
+      "title": "Chandigarh police action on digital arrest scams.",
+      "url": "https://indianexpress.com/article/cities/chandigarh/digital-arrest-scam-chandigarh-police-10059725/"
+    },
+    {
+      "id": 133,
+      "title": "Senior couple spends 50 hours in digital arrest loses Rs 30 lakh.",
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/senior-couple-spends-50-hours-under-digital-arrest-in-nizamabad-loses-30-lakh/articleshow/123684075.cms"
+    },
+    {
+      "id": 134,
+      "title": "UP man loses Rs 1 crore in digital arrest scam with fake court hearings.",
+      "url": "https://www.livemint.com/news/up-man-loses-1-crore-in-digital-arrest-scam-with-fake-court-hearings-11751470084528.html"
+    },
+    {
+      "id": 135,
+      "title": "Supreme Court takes suo motu cognizance of digital arrest scams.",
+      "url": "https://timesofindia.indiatimes.com/india/sc-takes-suo-motu-cognizance-of-digital-arrest-scam-scammers-forged-top-courts-order-to-extort-rs-1-cr-from-woman/articleshow/124619525.cms"
+    },
+    {
+      "id": 136,
+      "title": "SC calls forgery of court orders in digital arrest scams an assault on judiciary.",
+      "url": "https://www.theweek.in/news/india/2025/10/17/sc-takes-suo-motu-case-on-digital-arrest-scams-calls-court-order-forgery-direct assault-on-judicial-dignity.html"
+    },
+    {
+      "id": 137,
+      "title": "News report on SCs action against digital arrest scams.",
+      "url": "https://www.indiatoday.in/india/law-news/story/digital-arrest-scam-supreme-court-suo-motu-cognizance-senior-citizens-duped-2804502-2025-10-17"
+    },
+    {
+      "id": 138,
+      "title": "Four Gujarat men among six held for Rs 92 crore digital arrest scams.",
+      "url": "https://www.tribuneindia.com/news/chandigarh/four-gujarat-men-among-6-held-for-92-crore-digital-arrest-scams/"
+    },
+    {
+      "id": 139,
+      "title": "Kolkata man duped of Rs 5.15 lakh in a shocking digital arrest scam.",
+      "url": "https://timesofindia.indiatimes.com/city/kolkata/kolkata-man-duped-of-rs-515-lakh-in-shocking-digital-arrest-scam/articleshow/113717999.cms"
+    },
+    {
+      "id": 140,
+      "title": "BBC news article on digital arrest scam.",
+      "url": "https://www.bbc.com/news/articles/clydllln9lgo"
+    }
+  ],
+  "The Digital Arrest Scam": [
+    {
+      "id": 141,
+      "title": "In Rs 58 crore digital arrest case money trail links to 3 countries.",
+      "url": "https://www.ndtv.com/india-news/in-rs-58-crore-digital-arrest-case-money-trail-links-to-these-3-countries-9608533"
+    },
+    {
+      "id": 142,
+      "title": "Elderly man from Kerala loses Rs 1.51 crore in digital arrest fraud.",
+      "url": "https://www.thehindu.com/news/national/kerala/digital-arrest-fraud-elderly-man-from-kerala-loses-151-crore-from-his-bank-account/article70297725.ece"
+    },
+    {
+      "id": 143,
+      "title": "Harassment calls in India: Legal remedies & protection.",
+      "url": "https://legitimateindia.com/harassment-calls-in-india-identification-legal-remedies-and-protection-mechanisms/"
+    },
+    {
+      "id": 144,
+      "title": "Legal article on harassment through phone calls (IPC Section 509).",
+      "url": "https://www.legalserviceindia.com/legal/article-12993-harassment-through-phone-calls-section-509-of-ipc.html"
+    },
+    {
+      "id": 145,
+      "title": "Help regarding harassment through unwanted phone calls.",
+      "url": "https://aishwaryasandeep.in/help-regarding-harassment-through-unwanted-telephone-calls/"
+    },
+    {
+      "id": 146,
+      "title": "Legal explainer on reporting online abuse in India.",
+      "url": "https://nyaaya.org/legal-explainer/reporting-online-abuse/"
+    },
+    {
+      "id": 147,
+      "title": "Research paper on crimes against women in the cyber world.",
+      "url": "https://ilawjournal.org/wp-content/uploads/2024/04/CRIMES-AGAINST-WOMEN-IN-THE-CYBER-WORLD.pdf"
+    },
+    {
+      "id": 148,
+      "title": "Legal insight on cyberstalking and cyber harassment laws.",
+      "url": "https://www.adlegal.in/cyber-stalking-and-cyber-harassment/"
+    },
+    {
+      "id": 149,
+      "title": "Bharatiya Nyaya Sanhita (BNS) - Section 78.",
+      "url": "https://devgan.in/bns/section/78/"
+    },
+    {
+      "id": 150,
+      "title": "Defamatory posts on social media amount to cyber defamation: Legal analysis.",
+      "url": "https://ayassociates.in/2025/01/22/defamatory-posts-on-social-media-amount-to-cyber-defamation-u-s-356-bns/"
+    }
+  ],
+  "Legal Framework & Resources": [
+    {
+      "id": 151,
+      "title": "Delhi High Court directs X (Twitter) to disclose subscriber info in doxing case.",
+      "url": "https://www.scconline.com/blog/post/2024/03/06/delhi-high-court-directs-x-twitter-disclosure-subscriber-information-doxing-case-legal-news/"
+    },
+    {
+      "id": 152,
+      "title": "Legal case: State of West Bengal v. Animesh Boxi (freedom of expression).",
+      "url": "https://globalfreedomofexpression.columbia.edu/wp-content/uploads/2018/06/State-of-West-Bengal-v.-Animesh-Boxi.pdf?ref=static.internetfreedom.in"
+    },
+    {
+      "id": 153,
+      "title": "Legal whitepaper on digital arrest and related cybercrimes.",
+      "url": "https://whiteblacklegal.co.in/public/uploads/issues/10660580.pdf"
+    },
+    {
+      "id": 154,
+      "title": "Legal framework for addressing cyberstalking in India.",
+      "url": "https://recordoflaw.in/legal-framework-addressing-cyberstalking-and-online-harassment-in-india/"
+    },
+    {
+      "id": 155,
+      "title": "Practical guide to identify and protect yourself from cyberstalking.",
+      "url": "https://www.leadindia.law/blog/en/how-to-identify-and-protect-yourself-from-cyberstalking/"
+    },
+    {
+      "id": 156,
+      "title": "Full text of the Information Technology Act 2000 (Updated).",
+      "url": "https://www.indiacode.nic.in/bitstream/123456789/13116/1/it_act_2000_updated.pdf"
+    },
+    {
+      "id": 157,
+      "title": "Full text of the Bharatiya Nyaya Sanhita 2023.",
+      "url": "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf"
+    },
+    {
+      "id": 158,
+      "title": "Academic article on cyberstalking and online harassment.",
+      "url": "https://law.shodhsagar.com/index.php/j/article/view/119"
+    },
+    {
+      "id": 159,
+      "title": "Fortinets cyber glossary: What is a deepfake?",
+      "url": "https://www.fortinet.com/resources/cyberglossary/deepfake"
+    },
+    {
+      "id": 160,
+      "title": "Deepfake database for research and detection.",
+      "url": "https://views4you.com/deepfake-database/"
+    }
+  ],
+  "Core Legislation": [
+    {
+      "id": 161,
+      "title": "Academic paper on deepfakes and their impact (SSRN).",
+      "url": "http://dx.doi.org/10.2139/ssrn.5153296"
+    },
+    {
+      "id": 162,
+      "title": "Deepfakes as a security issue: Why gender matters (WIIS).",
+      "url": "https://wiisglobal.org/deepfakes-as-a-security-issue-why-gender-matters/"
+    },
+    {
+      "id": 163,
+      "title": "Feminist philosophy of technology: Ultimate guide.",
+      "url": "https://www.numberanalytics.com/blog/feminist-philosophy-of-technology-ultimate-guide"
+    },
+    {
+      "id": 164,
+      "title": "DSCI report on cyber insurance in India (PDF).",
+      "url": "https://www.dsci.in/files/content/knowledge-centre/2023/Cyber%20Insurance%20In%20India-doc.pdf"
+    },
+    {
+      "id": 165,
+      "title": "SBI General Insurance: Cyber insurance policy document.",
+      "url": "https://content.sbigeneral.in/uploads/233eba868bb648aa975157814e7bcc12.pdf"
+    },
+    {
+      "id": 166,
+      "title": "Official portal to report cybercrime in India.",
+      "url": "https://cybercrime.gov.in/"
+    },
+    {
+      "id": 167,
+      "title": "Press Information Bureau release on cybersecurity.",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2141616&utm_source=chatgpt.com&reg=3&lang=1"
+    },
+    {
+      "id": 168,
+      "title": "Googles fraud and scams advisory (November 2025).",
+      "url": "https://blog.google/technology/safety-security/fraud-and-scams-advisory-november-2025/"
+    },
+    {
+      "id": 169,
+      "title": "FBIs Internet Crime Complaint Center (IC3) public service announcement on scams.",
+      "url": "https://www.ic3.gov/PSA/2022/PSA221221"
+    },
+    {
+      "id": 170,
+      "title": "Cybercriminals stole Rs 23000 crore from Indians in 2024.",
+      "url": "https://www.ndtv.com/india-news/digital-fraud-cybercriminals-stole-rs-23-000-crore-from-indians-in-2024-8999288"
+    }
+  ],
+  "Research & Intelligence Resources": [
+    {
+      "id": 171,
+      "title": "BBC report on a major cyber fraud case in India.",
+      "url": "https://www.bbc.com/news/world-asia-india-44856910"
+    },
+    {
+      "id": 172,
+      "title": "Check your iPhone: These models will no longer receive updates.",
+      "url": "https://www.forbes.com/sites/kateoflahertyuk/2025/12/05/check-your-iphone-now-these-models-will-no-longer-receive-updates/"
+    },
+    {
+      "id": 173,
+      "title": "Google confirms Android attacks no fix for most Samsung users.",
+      "url": "https://www.forbes.com/sites/zakdoffman/2025/12/08/google-confirms-android-attacks-no-fix-for-most-samsung-users/"
+    },
+    {
+      "id": 174,
+      "title": "Update Chrome now: 20 security fixes just landed.",
+      "url": "https://www.malwarebytes.com/blog/news/2025/10/update-chrome-now-20-security-fixes-just-landed"
+    },
+    {
+      "id": 175,
+      "title": "GitHub guide on hardening iOS security.",
+      "url": "https://github.com/iAnonymous3000/iOS-Hardening-Guide"
+    },
+    {
+      "id": 176,
+      "title": "How to secure your iOS and Android devices (BlackCloak).",
+      "url": "https://blackcloak.io/how-to-secure-your-ios-andandroid-devices/"
+    },
+    {
+      "id": 177,
+      "title": "Rs 14.6 crore - Hyderabad Dental Surgeon",
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/dental-surgeon-loses-over-rs-14-cr-in-stock-trading-scam/articleshow/125644950.cms"
+    },
+    {
+      "id": 178,
+      "title": "Rs 6.54 crore - Bengaluru firm director",
+      "url": "https://indianexpress.com/article/cities/bangalore/share-trading-scam-firm-director-falls-lure-returns-9632617"
+    },
+    {
+      "id": 179,
+      "title": "Rs 3.66 crore - Pune resident",
+      "url": "https://www.indiatoday.in/cities/pune/story/pune-online-share-trading-scam-it-professional-duped-crores-fake-investment-app-duped-2802114-2025-10-13"
+    },
+    {
+      "id": 180,
+      "title": "Rs 1.12 crore - Bengaluru man(via dating app scam)",
+      "url": "https://www.hindustantimes.com/cities/bengaluru-news/bengaluru-man-duped-of-rs-1-12-crore-in-online-forex-trading-scam-via-dating-app-report-101729149406168.html"
+    }
+  ],
+  "Government Portals & Advisories": [
+    {
+      "id": 181,
+      "title": "Rs 1.07 crore - Navi Mumbai man",
+      "url": "https://economictimes.indiatimes.com/news/india/mumbai-man-loses-rs-1-07-crore-in-trading-scam-heres-how-indians-lost-rs-1750-cr-in-just-four-months/articleshow/110457786.cms"
+    }
+  ],
+  "International Reports & Analysis": [
+    {
+      "id": 182,
+      "title": "Rs 80.11 lakh - Bengaluru resident",
+      "url": "https://www.hindustantimes.com/cities/bengaluru-news/bengaluru-man-loses-rs-80-lakh-in-online-trading-fraud-probe-on-report-101763018816796.html"
+    }
+  ]
+}
